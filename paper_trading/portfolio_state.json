@@ -1,13 +1,13 @@
 {
-  "equity": 99579.80133010863,
-  "cash": 94718.55131484984,
+  "equity": 99679.26325265502,
+  "cash": 95341.21326486205,
   "positions": {
     "KOTAKBANK.NS": 1,
+    "ETERNAL.NS": 1,
     "COALINDIA.NS": 2,
     "SBIN.NS": 1,
-    "ONGC.NS": 5,
-    "ETERNAL.NS": 2,
-    "NTPC.NS": 3
+    "NTPC.NS": 3,
+    "TATASTEEL.NS": 5
   },
-  "date": "2026-10-23 00:00:00"
+  "date": "2026-10-30 00:00:00"
 }
