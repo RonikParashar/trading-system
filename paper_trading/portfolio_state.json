@@ -1,20 +1,21 @@
 {
-  "equity": 99869.73049685666,
-  "cash": 67430.3304724426,
+  "equity": 100001.69840658567,
+  "cash": 64119.99876058958,
   "positions": {
+    "KOTAKBANK.NS": 6,
+    "CIPLA.NS": 2,
     "DRREDDY.NS": 3,
-    "KOTAKBANK.NS": 5,
     "ADANIPORTS.NS": 1,
-    "ETERNAL.NS": 7,
-    "JSWSTEEL.NS": 2,
     "SUNPHARMA.NS": 1,
+    "JSWSTEEL.NS": 3,
+    "ETERNAL.NS": 6,
     "ICICIBANK.NS": 1,
-    "CIPLA.NS": 3,
     "SBIN.NS": 2,
-    "BHARTIARTL.NS": 1,
     "AXISBANK.NS": 1,
-    "HINDALCO.NS": 2,
-    "COALINDIA.NS": 8
+    "BHARTIARTL.NS": 1,
+    "TECHM.NS": 2,
+    "COALINDIA.NS": 11,
+    "BEL.NS": 5
   },
-  "date": "2026-11-27 00:00:00"
+  "date": "2026-12-04 00:00:00"
 }
